@@ -39,6 +39,10 @@ export const dict = {
         { title: '國立臺北商業大學', org: '資訊管理系 學士', date: '2021 - 2023' }
       ],
     certs: [
+    {
+        name: 'Python',
+        issuer: 'Information Technology Specialist'
+    },
     { 
         name: '98-381 Python\n\n98-364 資料庫\n\n98-367 網路安全', 
         issuer: 'Microsoft Technology Associate' 
@@ -141,6 +145,10 @@ export const dict = {
         { title: 'National Taipei University of Business', org: 'B.B.A. in Information Management', date: '2021 - 2023' }
       ],
     certs: [
+    {
+        name: 'Python',
+        issuer: 'Information Technology Specialist'
+    },
     { 
         name: '98-381 Python\n\n98-364 Database Fundamentals\n\n98-367 Security Fundamentals', 
         issuer: 'Microsoft Technology Associate' 
