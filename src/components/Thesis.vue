@@ -48,7 +48,7 @@
                 <div v-for="(pageImg, index) in thesisPages" :key="index"
                     class="absolute inset-0 origin-left transition-transform duration-700 ease-in-out preserve-3d"
                     :class="{ 'flipped': currentPage > index }"
-                    :style="{ zIndex: thesisPages.length - index }">
+                    :style="{ zIndex: currentPage > index ? index : thesisPages.length - index }">
                 
                 <!-- 正面 (右頁) -->
                 <div class="absolute inset-0 backface-hidden bg-white rounded-r-lg border border-slate-200 shadow-inner overflow-hidden">
