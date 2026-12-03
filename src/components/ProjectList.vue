@@ -101,8 +101,8 @@ const projectMeta = ref([
       { name: 'Cloudflare', icon: 'logos:cloudflare-icon' }
     ],
     links: [
-      { label: 'Live Demo', url: 'https://filter-demo.hwdev.bid/', icon: '🌐' }
-      // { label: 'GitHub', url: 'https://github.com/harrydulia/你的專案名稱', icon: '📦' }
+       { label: 'Live Demo', url: 'https://filter-demo.hwdev.bid/', icon: '🌐' }
+    //   // { label: 'GitHub', url: 'https://github.com/harrydulia/你的專案名稱', icon: '📦' }
     ]
   },
   {
@@ -117,11 +117,11 @@ const projectMeta = ref([
       { name: '', icon: 'logos:php' },
       { name: 'AJAX', icon: 'mdi:sync' },
       { name: '', icon: 'logos:xampp' }
-    ],
-    links: [
-      { label: 'App Store', url: 'https://apps.apple.com/tw/app/thenewme/id6444411370', icon: '📱' },
-      { label: 'Web', url: 'http://thenewme.com.tw/thenewme/index.html', icon: '🌐' }
     ]
+    // links: [
+    //   { label: 'App Store', url: 'https://apps.apple.com/tw/app/thenewme/id6444411370', icon: '📱' },
+    //   { label: 'Web', url: 'http://thenewme.com.tw/thenewme/index.html', icon: '🌐' }
+    // ]
   },
   {
     currentIndex: 0,
