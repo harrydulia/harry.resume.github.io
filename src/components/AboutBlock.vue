@@ -36,7 +36,9 @@
           </svg>
         </a>
         <a
-          href="mailto:wharry1129@gmail.com"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=wharry1129@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label="Gmail"
           title="Gmail"
           class="w-9 h-9 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center hover:bg-[#EA4335] hover:text-white hover:-translate-y-0.5 transition-all duration-200"
