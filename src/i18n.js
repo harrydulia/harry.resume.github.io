@@ -20,7 +20,7 @@ export const dict = {
     about: {
       role: '工程師 / 最佳化工程 / 投資組合',
       desc1: '我是吳柏霖，生於雲林縣，父母從小不侷限我的發展，只叮囑我做任何事情要用認真負責的態度。',
-      desc2: '在資訊科技浪潮下，我選擇了資訊管理作為我的專業領域，父母也鼓勵我要在這個時代不斷學習、與時俱進，大學時期，我紮實地建立了例如：資料庫、程式設計、計算機網路等核心知識；進入資管系人工智慧研究所後，更是我專業能力躍升的關鍵時期，目前正如火如荼在碩士論文的研究過程，在這其中，我培養了扎實的獨立研究能力，從界定問題、蒐集與分析國外文獻、設計研究方法，到寫Python來執行我的實驗，每一步過程讓我學會如何面對一個複雜且無標準答案的問題，並有系統地拆解、執行，盡可能的在最終提出有效的解決方案。',
+      desc2: '在資訊科技浪潮下，我選擇了資訊管理作為我的專業領域，父母也鼓勵我要在這個時代不斷學習、與時俱進，大學時期，我紮實地建立了例如：資料庫、程式設計、計算機概論等核心知識；進入資管系人工智慧與商業應用研究所後，更是我專業能力躍升的關鍵時期，在碩士論文的研究過程，我培養了扎實的獨立研究能力，從界定問題、蒐集與分析國外文獻、設計研究方法，到透過Python及Gurobi來求解我的實驗，每一步過程讓我學會如何面對一個複雜且無標準答案的問題，並有系統地拆解、執行，盡可能的在最終提出有效的解決方案。',
       desc3: '最後，我期望在這個資訊爆炸、AI快速成長的世代，能夠不斷學習、與時俱進。',
       location: '台灣，台北'
     },
@@ -126,7 +126,7 @@ export const dict = {
     about: {
       role: 'Engineer / Optimization / Portfolio',
       desc1: 'My name is Harry Wu, and I was born in Yunlin County. Growing up, my parents never restricted my personal development; they simply taught me to approach everything I do with a dedicated and responsible attitude.',
-      desc2: "Driven by the wave of information technology, I chose Information Management as my field of expertise, encouraged by my parents to continuously learn and keep pace with the changing times. During my undergraduate studies, I built a solid foundation of core knowledge in areas such as databases, programming, and computer networks. Entering the Master's program in Artificial Intelligence within the Department of Information Management marked a critical leap in my professional capabilities. I am currently deeply engaged in my master's thesis research. Through this journey, I have cultivated robust independent research skills. From defining problems, gathering and analyzing international literature, and designing research methodologies, to writing Python code to execute my experiments—every step has taught me how to confront complex problems that have no standard answers. I have learned to systematically deconstruct these challenges, execute my plans, and ultimately propose the most effective solutions possible.",
+      desc2:"Amid the rapid wave of information technology, I chose the Department of Information  Management as my field of study, encouraged by my parents to keep learning and stay ahead in this evolving era. During my undergraduate studies, I built a solid foundation in core subjects such as databases, programming, and computer science fundamentals. Pursuing my master's degree in the Artificial Intelligence and Business Applications program within the Department of Information  Management marked a pivotal stage in elevating my professional capabilities. Through my master's thesis, I developed strong independent research skills. From defining the problem, reviewing and analyzing international literature, and designing research methodologies to solving my experimental models using Python and Gurobi, every step taught me how to approach complex, open-ended problems—systematically breaking them down, executing the plan, and ultimately delivering effective solutions.",
       desc3: 'Finally,I aspire to continuously learn and evolve in this era of information explosion and rapid AI advancement.',
       location: 'Taipei, Taiwan'
     },
